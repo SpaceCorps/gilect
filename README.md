@@ -1,3 +1,5 @@
+> **Deprecated.** This repository is archived and no longer maintained. It is kept read-only for reference.
+
 # Gilect
 
 **Gilect** is a React component library that brings high-performance, "Apple-style" glass UI effects to your web applications using WebGL.
